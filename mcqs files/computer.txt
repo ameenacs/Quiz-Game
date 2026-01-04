@@ -1,0 +1,70 @@
+E
+What does CPU stand for?
+Central Process Unit
+Central Processing Unit
+Computer Power Unit
+None
+2
+E
+Which is an input device?
+Monitor
+Keyboard
+Printer
+Speaker
+2
+M
+What is RAM?
+Permanent memory
+Temporary memory
+Hard disk
+CPU
+2
+M
+Which language is used for web?
+C++
+HTML
+Python
+Java
+2
+H
+What does OS manage?
+Hardware
+Software
+Both
+None
+3
+E
+Which is not an OS?
+Windows
+Linux
+Chrome
+MS Word
+4
+M
+Binary system uses?
+0 & 1
+1 & 2
+2 & 3
+None
+1
+H
+Which protocol for web?
+FTP
+HTTP
+SMTP
+POP
+2
+M
+What is software?
+Programs
+Hardware
+Device
+Memory
+1
+H
+What does AI mean?
+Artificial Intelligence
+Auto Info
+Advanced Internet
+None
+1

@@ -1,0 +1,4 @@
+ameena: 20
+hamza: 10
+asd: 20
+ameena: 20

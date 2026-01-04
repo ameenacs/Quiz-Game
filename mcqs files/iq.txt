@@ -1,0 +1,70 @@
+E
+2+2=?
+3
+4
+5
+6
+2
+E
+Odd one?
+2
+4
+6
+7
+4
+M
+Series: 2,4,8,?
+10
+12
+14
+16
+4
+M
+Opposite of hot?
+Cold
+Warm
+Heat
+Dry
+1
+H
+If ALL=A3, CAT=?
+C3
+A3
+T3
+All
+4
+E
+Which is triangle?
+Circle
+Square
+Triangle
+Line
+3
+M
+Day before Monday?
+Sunday
+Saturday
+Friday
+Tuesday
+2
+H
+Mirror of 12?
+21
+12
+02
+None
+1
+M
+Fastest?
+Snail
+Horse
+Cheetah
+Dog
+3
+H
+If A=1, Z=?
+24
+25
+26
+27
+3

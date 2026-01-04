@@ -1,0 +1,70 @@
+E
+How many players in football team?
+9
+10
+11
+12
+3
+E
+Which sport uses bat?
+Hockey
+Cricket
+Football
+Tennis
+2
+M
+Olympics held every?
+2 years
+3 years
+4 years
+5 years
+3
+M
+Which country won 2018 WC?
+Brazil
+Germany
+France
+Argentina
+3
+H
+Who has most Olympic golds?
+Bolt
+Phelps
+Lewis
+Owens
+2
+E
+Tennis Grand Slam count?
+3
+4
+5
+6
+2
+M
+Cricket WC overs?
+20
+30
+50
+60
+3
+H
+Fastest man?
+Bolt
+Lewis
+Carl
+Ben
+1
+M
+Hockey national sport of?
+India
+Pakistan
+China
+Japan
+2
+H
+FIFA founded?
+1904
+1920
+1930
+1945
+1
